@@ -379,7 +379,7 @@ python generate_kb.py --model ollama/mistral --api-base http://localhost:11434 -
 
 **Built with** ❤️ **using Python · Qdrant · OpenAI · FastAPI · Streamlit · RAGAS**
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasad-vichare/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white)](https://prasadvichare-28.github.io/)
 
 </div>
