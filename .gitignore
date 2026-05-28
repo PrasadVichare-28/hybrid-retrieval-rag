@@ -1,0 +1,32 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Data (keep schema, ignore large generated files)
+data/knowledge_base_generated.csv
+
+# Qdrant local storage (if not using Docker volume)
+qdrant_storage/
+
+# Evaluation outputs
+evaluation_results/
+*.json
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+evaluation_results/ 
