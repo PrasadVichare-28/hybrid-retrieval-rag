@@ -375,14 +375,6 @@ python generate_kb.py --model ollama/mistral --api-base http://localhost:11434 -
 
 ---
 
-## 🙏 Acknowledgements
-
-> Originally inspired by [techwithprateek/hybrid-retrieval-rag](https://github.com/techwithprateek/hybrid-retrieval-rag).  
-> Significantly extended with persistent vector store (Qdrant), embedding cache,  
-> FastAPI production serving layer, RAGAS evaluation, and redesigned UI.
-
----
-
 <div align="center">
 
 **Built with** ❤️ **using Python · Qdrant · OpenAI · FastAPI · Streamlit · RAGAS**
